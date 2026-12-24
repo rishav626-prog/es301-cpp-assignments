@@ -1,5 +1,6 @@
 # Programming Assignment 5: Rainwater Harvesting and Water Conservation Calculator
 
+**Student Name:** Rishav Roshan | **Roll No.:** 0902CS251131  
 **Module 5:** Social Issues and the Environment  
 **Course:** ES-301 / EEES / CSE-B (July–Dec 2026)  
 **Source File:** [`assignment5.cpp`](./assignment5.cpp)

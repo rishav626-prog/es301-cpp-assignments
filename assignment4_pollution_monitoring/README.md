@@ -1,5 +1,6 @@
 # Programming Assignment 4: Environmental Pollution Monitoring and Analysis
 
+**Student Name:** Rishav Roshan | **Roll No.:** 0902CS251131  
 **Module 4:** Environmental Pollution  
 **Course:** ES-301 / EEES / CSE-B (July–Dec 2026)  
 **Source File:** [`assignment4.cpp`](./assignment4.cpp)

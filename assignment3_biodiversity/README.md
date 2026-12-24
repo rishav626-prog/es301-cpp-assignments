@@ -1,5 +1,6 @@
 # Programming Assignment 3: Biodiversity Assessment and Conservation Analysis
 
+**Student Name:** Rishav Roshan | **Roll No.:** 0902CS251131  
 **Module 3:** Biodiversity and Its Conservation  
 **Course:** ES-301 / EEES / CSE-B (July–Dec 2026)  
 **Source File:** [`assignment3.cpp`](./assignment3.cpp)

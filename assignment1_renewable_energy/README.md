@@ -1,5 +1,6 @@
 # Programming Assignment 1: Renewable Energy Consumption and Efficiency Analysis
 
+**Student Name:** Rishav Roshan | **Roll No.:** 0902CS251131  
 **Module 1:** Introduction to Energy Science  
 **Course:** ES-301 / EEES / CSE-B (July–Dec 2026)  
 **Source File:** [`assignment1.cpp`](./assignment1.cpp)

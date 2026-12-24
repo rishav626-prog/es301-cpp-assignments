@@ -1,5 +1,7 @@
 # ES-301 Programming Assignments (C++17)
 
+**Student Name:** Rishav Roshan  
+**Roll Number:** 0902CS251131  
 **Course:** ES-301 / EEES / CSE-B (July–Dec 2026)  
 **Assignment Date:** 18.12.2026  
 **Submission Deadline:** 25th Dec 2026  

@@ -1,5 +1,6 @@
 # Programming Assignment 2: Ecosystem Analysis — Food Chain and Energy Flow
 
+**Student Name:** Rishav Roshan | **Roll No.:** 0902CS251131  
 **Module 2:** Ecosystems  
 **Course:** ES-301 / EEES / CSE-B (July–Dec 2026)  
 **Source File:** [`assignment2.cpp`](./assignment2.cpp)
