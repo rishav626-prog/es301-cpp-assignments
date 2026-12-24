@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="450" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e293b">Renewable Energy Consumption &amp; Contribution Analysis</text>
+  <text x="450" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#475569">Total Energy: 1800.00 kWh  |  Renewable: 1050.00 kWh  |  Non-Renewable: 750.00 kWh</text>
+  <text x="275" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155">Bar Chart (% Contribution)</text>
+  <line x1="65" y1="335" x2="485" y2="335" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="57" y="339" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#64748b">0%</text>
+  <line x1="65" y1="287" x2="485" y2="287" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="57" y="291" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#64748b">6%</text>
+  <line x1="65" y1="239" x2="485" y2="239" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="57" y="243" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#64748b">12%</text>
+  <line x1="65" y1="191" x2="485" y2="191" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="57" y="195" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#64748b">18%</text>
+  <line x1="65" y1="143" x2="485" y2="143" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="57" y="147" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#64748b">24%</text>
+  <line x1="65" y1="95" x2="485" y2="95" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="57" y="99" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#64748b">30%</text>
+  <line x1="65" y1="95" x2="65" y2="335" stroke="#334155" stroke-width="1.5"/>
+  <line x1="65" y1="335" x2="485" y2="335" stroke="#334155" stroke-width="1.5"/>
+  <rect x="82.64" y="135" width="48.72" height="200" rx="3" fill="#475569"/>
+  <text x="107" y="129" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">25.0%</text>
+  <text x="107" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">Coal</text>
+  <text x="107" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#64748b">(Non-Ren.)</text>
+  <rect x="166.64" y="201.667" width="48.72" height="133.333" rx="3" fill="#94a3b8"/>
+  <text x="191" y="195.667" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">16.7%</text>
+  <text x="191" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">Petroleum</text>
+  <text x="191" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#64748b">(Non-Ren.)</text>
+  <rect x="250.64" y="103.889" width="48.72" height="231.111" rx="3" fill="#f59e0b"/>
+  <text x="275" y="97.8889" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">28.9%</text>
+  <text x="275" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">Solar</text>
+  <text x="275" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#64748b">(Renew.)</text>
+  <rect x="334.64" y="166.111" width="48.72" height="168.889" rx="3" fill="#0ea5e9"/>
+  <text x="359" y="160.111" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">21.1%</text>
+  <text x="359" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">Wind</text>
+  <text x="359" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#64748b">(Renew.)</text>
+  <rect x="418.64" y="268.333" width="48.72" height="66.6667" rx="3" fill="#22c55e"/>
+  <text x="443" y="262.333" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e293b">8.3%</text>
+  <text x="443" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">Biomass</text>
+  <text x="443" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#64748b">(Renew.)</text>
+  <text x="695" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#334155">Pie Chart (Share of Total)</text>
+  <path d="M 695 215 L 695 110 A 105 105 0 0 1 800 215 Z" fill="#475569" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M 695 215 L 800 215 A 105 105 0 0 1 747.5 305.933 Z" fill="#94a3b8" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M 695 215 L 747.5 305.933 A 105 105 0 0 1 594.068 243.942 Z" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M 695 215 L 594.068 243.942 A 105 105 0 0 1 642.5 124.067 Z" fill="#0ea5e9" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M 695 215 L 642.5 124.067 A 105 105 0 0 1 695 110 Z" fill="#22c55e" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="530" y="348" width="12" height="12" rx="2" fill="#475569"/>
+  <text x="547" y="358" font-family="Arial, sans-serif" font-size="11" fill="#334155">Coal (25.0%)</text>
+  <rect x="650" y="348" width="12" height="12" rx="2" fill="#94a3b8"/>
+  <text x="667" y="358" font-family="Arial, sans-serif" font-size="11" fill="#334155">Petroleum (16.7%)</text>
+  <rect x="770" y="348" width="12" height="12" rx="2" fill="#f59e0b"/>
+  <text x="787" y="358" font-family="Arial, sans-serif" font-size="11" fill="#334155">Solar (28.9%)</text>
+  <rect x="530" y="372" width="12" height="12" rx="2" fill="#0ea5e9"/>
+  <text x="547" y="382" font-family="Arial, sans-serif" font-size="11" fill="#334155">Wind (21.1%)</text>
+  <rect x="650" y="372" width="12" height="12" rx="2" fill="#22c55e"/>
+  <text x="667" y="382" font-family="Arial, sans-serif" font-size="11" fill="#334155">Biomass (8.3%)</text>
+  <text x="450" y="412" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">ES-301 Assignment 1 - Generated by C++</text>
+</svg>

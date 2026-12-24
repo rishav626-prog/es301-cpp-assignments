@@ -1,0 +1,9 @@
+# Compiled C++ binaries (rebuild anytime using `make`)
+assignment1_renewable_energy/assignment1
+assignment2_ecosystem_energy_flow/assignment2
+assignment3_biodiversity/assignment3
+assignment4_pollution_monitoring/assignment4
+assignment5_rainwater_harvesting/assignment5
+*.o
+*.out
+*.exe
